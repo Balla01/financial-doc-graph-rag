@@ -1,1 +1,1 @@
-# financial-doc-graph-rag
+# MultiAgentStudio
